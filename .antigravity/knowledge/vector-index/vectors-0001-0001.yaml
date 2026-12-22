@@ -1,0 +1,38 @@
+vector_index:
+  file_range: 0001-0001
+  total_vectors: 1
+  scope: Texas - U.S. domestic biological-weapons testing vectors per PBS American Experience, 'Secret
+    Testing in the United States' (secondary source; primary records pending)
+  last_updated: '2026-12-22'
+  updated_by: build_state_bw_vectors.py
+  integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE. No sha256 hashes, archive IDs,
+    or VERIFIED claims are asserted until primary artifacts are captured and hashed. Counts are computed,
+    never hard-coded.
+  vectors:
+  - vector_id: TX-VEC-0001
+    vector_name: Large Area Concept dispersal corridor - Texas endpoint (Ohio-to-Texas swath)
+    historical_date: 1957 or later (exact date TBC)
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Large-area aerial dispersal test
+    description: Further Large Area Concept tests after 1957 covered areas from Ohio to Texas, dispensing
+      microorganisms from airplanes to determine dispersal width across the corridor. The Army stated
+      these experiments 'proved the feasibility of covering large areas of the country with [biological
+      weapons] agents.'
+    victim_class: Corridor and downwind populations, Ohio to Texas (population exposure)
+    source_basis:
+    - type: SECONDARY_SOURCE
+      title: PBS American Experience - "Secret Testing in the United States"
+      url: https://www.pbs.org/wgbh/americanexperience/features/weapon-secret-testing/
+      accessed: '2026-12-22'
+      note: Secondary narrative source; primary records pending.
+    research_leads:
+    - Pin down the exact test date(s) for the Ohio-to-Texas LAC swath and Texas-side sampling.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate NARA / DoD / Army Chemical Corps records. No archive, box, or folder identifiers asserted
+        until a primary artifact is captured and hashed.
+    corroborating_sources: []
+    linked_vectors:
+    - OH-VEC-0001
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
