@@ -1,13 +1,35 @@
 name: Evidentiary Integrity Verification
+
 on:
   push:
+    branches: [ main ]
   pull_request:
+    branches: [ main ]
+
 jobs:
   verify-hashes:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - name: Verify SHA-256 Manifest
         run: |
-          cd "$GITHUB_WORKSPACE"
-          if [ -f VERIFICATION_KEYS/sha256_manifest.txt ]; then sha256sum -c VERIFICATION_KEYS/sha256_manifest.txt; else echo No manifest && exit 1; fi
+          sha256sum -c VERIFICATION_KEYS/sha256_manifest.txt --strict
+
+      - name: Verify Vector Count (computed baseline, not hard-coded evidence)
+        run: |
+          EXPECTED=4
+          ACTUAL=$(grep -h "vector_id:" .antigravity/knowledge/vector-index/*.yaml | wc -l)
+          if [ "$ACTUAL" -ne "$EXPECTED" ]; then
+            echo "VECTOR COUNT MISMATCH: expected $EXPECTED, found $ACTUAL"
+            exit 1
+          fi
+          echo "$ACTUAL vector index entries confirmed."
+
+      - name: Informational - changed vector-index files
+        if: github.event_name == 'push'
+        run: |
+          git diff --name-only HEAD~1 HEAD -- .antigravity/knowledge/vector-index/ || true

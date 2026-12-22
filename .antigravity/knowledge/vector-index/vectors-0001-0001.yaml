@@ -8,6 +8,8 @@ vector_index:
   integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE. No sha256 hashes, archive IDs,
     or VERIFIED claims are asserted until primary artifacts are captured and hashed. Counts are computed,
     never hard-coded.
+  linked_vector_repos:
+    OH-VEC-0001: US_OH
   vectors:
   - vector_id: TX-VEC-0001
     vector_name: Large Area Concept dispersal corridor - Texas endpoint (Ohio-to-Texas swath)

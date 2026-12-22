@@ -56,8 +56,7 @@ vector_index:
       tests and also in other tests on other sites.'
     scope_tag: PROGRAM_CONTEXT
     source_basis:
-    - &id001
-      type: SECONDARY_SOURCE
+    - type: SECONDARY_SOURCE
       title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
         Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
       url: https://journals.asm.org/doi/10.1128/cmr.00017-11
@@ -94,7 +93,15 @@ vector_index:
       were asymptomatic. Paine does not address whether the men were military personnel or civilian volunteers.'
     scope_tag: PROGRAM_CONTEXT
     source_basis:
-    - *id001
+    - type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
     research_leads:
     - Locate the Paine 1945/1946 publication (ref. 292 in the ASM review) and identify the subjects and
       consent status.
