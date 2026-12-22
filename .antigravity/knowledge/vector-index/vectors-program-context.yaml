@@ -1,0 +1,109 @@
+vector_index:
+  file_range: PROGRAM-CONTEXT
+  total_vectors: 3
+  scope: PROGRAM_CONTEXT - national program-level leads, not state-specific events (Samoa PACIFIC_CONTEXT
+    precedent). Tagged so validators never treat these as this state's own history.
+  last_updated: '2026-12-22'
+  updated_by: ingest_report_leads.py
+  integrity_note: All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE; excerpt-derived secondary sources
+    only.
+  vectors:
+  - vector_id: PROG-CTX-0001
+    vector_name: 'Army report publicized March 1977: 239 open-air BW tests between WWII and 1969'
+    historical_date: 1977-03
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Program disclosure
+    description: 'Per the NYT excerpt (1977-03-09, reporting an Army report made public 1977-03-08): 239
+      ''open air'' tests of biological warfare agents were conducted between World War II and the end
+      of the chemical and biological warfare programs in 1969. In all cases the released material was
+      presumed harmless - in some instances an inert chemical, in others bacteria presumed then to be
+      harmless; the reports indicated the harmlessness of some of the germs has since been questioned.
+      The testing program consisted of two phases, the first involving presumably harmless simulants (excerpt
+      truncated at this point; the full report must be located).'
+    scope_tag: PROGRAM_CONTEXT
+    source_basis:
+    - type: SECONDARY_SOURCE
+      title: The New York Times - 'Army Tells of U.S. Germ War Tests' (Harold M. Schmeck Jr., 1977-03-09)
+      url: https://www.nytimes.com/1977/03/09/archives/army-tells-of-us-germ-war-tests-safety-of-simulated-agents-at-issue.html
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured (archives page).
+    research_leads:
+    - Obtain the full 1977 Army report (239-test tally, phase structure) via NARA / Army holdings and
+      the NYT archive article.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors: []
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: PROG-CTX-0002
+    vector_name: 'Congressional hearings of 8 March and 23 May 1977: public-domain vs non-public-domain
+      Serratia test ranges'
+    historical_date: 1977-03-08 / 1977-05-23
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Program disclosure / oversight hearings
+    description: 'Per the ASM review excerpt: hearings on 8 March 1977 and 23 May 1977 revealed that S.
+      marcescens had been tested at ''public domain'' sites (civilian population areas) a total of at
+      least 7 times, from 18 August 1949 in Washington, DC, until March 1968 in Hawaii. S. marcescens
+      was tested against non-public-domain sites (government and military facilities) at least 29 times,
+      from December 1950 at Naval Amphibious Base, Little Creek, VA, to 16 October 1968 at Edwards Air
+      Force Base, CA. Other agents, such as B. globigii and A. fumigatus, were used in many of the same
+      tests and also in other tests on other sites.'
+    scope_tag: PROGRAM_CONTEXT
+    source_basis:
+    - &id001
+      type: SECONDARY_SOURCE
+      title: 'Clinical Microbiology Reviews - ''Serratia Infections: from Military Experiments to Current
+        Practice'' (Steven D. Mahlen, ASM, 2011-10, doi:10.1128/cmr.00017-11)'
+      url: https://journals.asm.org/doi/10.1128/cmr.00017-11
+      accessed: '2026-12-22'
+      access_method: SEARCH_EXCERPT
+      status: PUBLIC_WEB_UNVERIFIED
+      note: Full text not captured; excerpt cites Farmer et al., Wheat et al. 1951, and 1977 hearing records
+        - primary citations to be located via the review's reference list.
+    research_leads:
+    - Obtain the hearing transcripts/records of 8 March and 23 May 1977 (Congress.gov / NARA) containing
+      the enumerated test lists.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors: []
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: PROG-CTX-0003
+    vector_name: 2 October 1945 Camp Detrick human-exposure experiment (Captain Tom Paine)
+    historical_date: '1945-10-02'
+    era: Cold War Domestic BW Testing Era (1949-1969)
+    category: Human exposure experiment (pre-domestic-testing-program)
+    description: 'Per the ASM review excerpt (citing Paine ref. 292): in an attempt to test equipment
+      designed to remove bacteria from air and to show that S. marcescens could act as a human pathogen,
+      Captain Tom Paine of the U.S. Army conducted an experiment on 2 October 1945 at Camp Detrick, MD,
+      exposing four individuals to about 2,000,000 viable S. marcescens cells per cubic foot of air for
+      2.5 hours. Two of the men had previously been exposed to S. marcescens by accident in another test
+      of air-removal equipment. Each subject was admitted to a hospital and monitored; hours after exposure
+      each developed body aches, malaise, ''smarting of the eyes,'' and green sputum production; three
+      had fever and chills and two still had fever at 24 hours; four days after the experiment all subjects
+      were asymptomatic. Paine does not address whether the men were military personnel or civilian volunteers.'
+    scope_tag: PROGRAM_CONTEXT
+    source_basis:
+    - *id001
+    research_leads:
+    - Locate the Paine 1945/1946 publication (ref. 292 in the ASM review) and identify the subjects and
+      consent status.
+    primary_source:
+      status: PENDING_PRIMARY_SOURCE
+      note: Locate primary records (NARA / DoD / hearing transcripts / journal articles). No archive,
+        box, folder, docket, or citation identifiers asserted until a primary artifact is captured and
+        hashed.
+    corroborating_sources: []
+    linked_vectors: []
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

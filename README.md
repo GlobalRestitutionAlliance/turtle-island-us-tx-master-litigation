@@ -28,9 +28,16 @@ holdings) are located, captured, and hashed. No archive identifiers, docket
 numbers, or citations have been fabricated.
 
 
-## Vectors in this repository (1)
+## Vectors in this repository (1 state-specific)
 
 - `TX-VEC-0001` (1957 or later (exact date TBC)) Large Area Concept dispersal corridor - Texas endpoint (Ohio-to-Texas swath)
+
+
+### Program-context leads (tagged PROGRAM_CONTEXT, not state-specific)
+
+- `PROG-CTX-0001` (1977-03) Army report publicized March 1977: 239 open-air BW tests between WWII and 1969
+- `PROG-CTX-0002` (1977-03-08 / 1977-05-23) Congressional hearings of 8 March and 23 May 1977: public-domain vs non-public-domain Serratia test ranges
+- `PROG-CTX-0003` (1945-10-02) 2 October 1945 Camp Detrick human-exposure experiment (Captain Tom Paine)
 
 ## Guardrails
 
